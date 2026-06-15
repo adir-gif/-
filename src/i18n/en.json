@@ -1,0 +1,246 @@
+{
+  "common": {
+    "appName": "Cairn",
+    "tagline": "Small stones. A clear path.",
+    "save": "Save",
+    "cancel": "Cancel",
+    "done": "Done",
+    "edit": "Edit",
+    "delete": "Delete",
+    "next": "Next",
+    "back": "Back",
+    "skip": "Skip",
+    "add": "Add",
+    "continue": "Continue",
+    "close": "Close",
+    "optional": "optional",
+    "example": "Example",
+    "getStarted": "Get started",
+    "progressStep": "Step {{current}} of {{total}}"
+  },
+  "tabs": {
+    "today": "Today",
+    "progress": "Progress",
+    "inspiration": "Inspiration",
+    "settings": "Settings"
+  },
+  "onboarding": {
+    "welcomeTitle": "Welcome to Cairn",
+    "welcomeBody": "Big change is just a pile of small, repeated choices. Cairn helps you stack tiny actions until they become who you are.",
+    "welcomeCta": "Let's begin",
+    "identityTitle": "Who are you becoming?",
+    "identityBody": "Lasting habits grow from identity, not pressure. Finish this sentence — every habit you keep is a small vote for this person.",
+    "identityPrefix": "I am someone who…",
+    "identityPlaceholder": "moves a little every day",
+    "identityExamplesTitle": "Need a spark?",
+    "identityExamples": [
+      "looks after their body and mind",
+      "finishes what they start",
+      "shows up for the people they love",
+      "keeps promises to themselves"
+    ],
+    "habitsTitle": "Pick one to three starter habits",
+    "habitsBody": "Fewer is better. Choose habits small enough that you can't say no.",
+    "habitTitlePlaceholder": "e.g. Move my body",
+    "cueLabel": "When will it happen?",
+    "cuePlaceholder": "e.g. After my morning coffee",
+    "twoMinTitle": "Shrink it to two minutes",
+    "twoMinBody": "Every habit gets a starter version so small it feels almost too easy. Master showing up first; grow it later.",
+    "twoMinPlaceholder": "e.g. Put my shoes on and step outside",
+    "addAnother": "Add another habit",
+    "finishTitle": "Your first cairn is set",
+    "finishBody": "Each time you show up, you add a stone. Let's place the first one today.",
+    "finishCta": "Go to Today",
+    "needTitle": "Add a short title so you can track it."
+  },
+  "today": {
+    "greeting": "Today",
+    "dateFormat": "dddd, MMMM D",
+    "remaining_one": "{{count}} habit to go",
+    "remaining_other": "{{count}} habits to go",
+    "allDoneTitle": "Every stone placed",
+    "allDoneBody": "You showed up for all of today's habits. That's another vote for who you're becoming.",
+    "emptyTitle": "No habits yet",
+    "emptyBody": "Add your first tiny habit and start your chain today.",
+    "emptyCta": "Create a habit",
+    "addHabit": "New habit"
+  },
+  "streak": {
+    "current": "Current streak",
+    "longest": "Longest",
+    "count_one": "{{count}} day",
+    "count_other": "{{count}} days",
+    "none": "Not started",
+    "doneToday": "Done today",
+    "restDay": "Rest day",
+    "atRisk": "At risk",
+    "broken": "Chain reset",
+    "recoverTitle": "Don't miss twice",
+    "recoverBody": "You missed yesterday — that's human. The rule that matters: never miss two in a row. Do the two-minute version now and the chain lives on.",
+    "recoverCta": "I'll show up today",
+    "votes_one": "{{count}} vote cast",
+    "votes_other": "{{count}} votes cast"
+  },
+  "habit": {
+    "newTitle": "New habit",
+    "editTitle": "Edit habit",
+    "detailTitle": "Habit",
+    "typeLabel": "What kind of habit?",
+    "typeBuild": "Build a habit",
+    "typeBreak": "Break a habit",
+    "titleLabel": "Name it",
+    "titlePlaceholder": "e.g. Read before sleep",
+    "identityLabel": "This is a vote for…",
+    "identityNone": "No identity yet",
+    "identityPick": "Choose an identity",
+    "intentionLabel": "Make it obvious",
+    "intentionHelp": "Decide in advance when and where. A clear plan beats willpower.",
+    "intentionSentence": "I will {{habit}} at {{time}} in {{location}}.",
+    "timeLabel": "Time",
+    "timePlaceholder": "e.g. 7am",
+    "locationLabel": "Place",
+    "locationPlaceholder": "e.g. the kitchen",
+    "stackLabel": "Stack it on a routine",
+    "stackHelp": "Attach the new habit to something you already do every day.",
+    "stackNone": "Don't stack it",
+    "stackSentence": "After I {{anchor}}, I will {{habit}}.",
+    "twoMinLabel": "The two-minute version",
+    "twoMinHelp": "The smallest possible rep. This is the habit you actually commit to.",
+    "twoMinPlaceholder": "e.g. Read a single page",
+    "scheduleLabel": "How often?",
+    "scheduleDaily": "Every day",
+    "scheduleWeekdays": "Specific days",
+    "saveCta": "Save habit",
+    "archive": "Archive habit",
+    "deleteConfirmTitle": "Delete this habit?",
+    "deleteConfirmBody": "This removes the habit and its history. This can't be undone.",
+    "weekdayShort": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+  },
+  "laws": {
+    "buildSection": "Make it stick",
+    "breakSection": "Make it fade",
+    "buildIntro": "Four small levers make a good habit easier to keep.",
+    "breakIntro": "To loosen an unwanted habit, flip each lever the other way.",
+    "build": {
+      "obvious": {
+        "title": "1 · Make it obvious",
+        "prompt": "Name the cue that will trigger it",
+        "placeholder": "e.g. When the kettle starts boiling"
+      },
+      "attractive": {
+        "title": "2 · Make it attractive",
+        "prompt": "Pair it with something you enjoy",
+        "placeholder": "e.g. Only play my favourite playlist while I do it"
+      },
+      "easy": {
+        "title": "3 · Make it easy",
+        "prompt": "Remove a little friction in advance",
+        "placeholder": "e.g. Lay out everything I need the night before"
+      },
+      "satisfying": {
+        "title": "4 · Make it satisfying",
+        "prompt": "Give yourself an immediate, honest reward",
+        "placeholder": "e.g. Tick the chain and savour the win"
+      }
+    },
+    "break": {
+      "invisible": {
+        "title": "1 · Make it invisible",
+        "prompt": "Remove the cue from your space",
+        "placeholder": "e.g. Keep the phone in another room"
+      },
+      "unattractive": {
+        "title": "2 · Make it unattractive",
+        "prompt": "Reframe what it really costs you",
+        "placeholder": "e.g. Notice how restless it leaves me"
+      },
+      "difficult": {
+        "title": "3 · Make it difficult",
+        "prompt": "Add friction between you and it",
+        "placeholder": "e.g. Log out so it takes effort to start"
+      },
+      "unsatisfying": {
+        "title": "4 · Make it unsatisfying",
+        "prompt": "Add an immediate cost or witness",
+        "placeholder": "e.g. Tell a friend and report back daily"
+      }
+    }
+  },
+  "progress": {
+    "title": "Your progress",
+    "completionRate": "Show-up rate",
+    "last30": "Last 30 days",
+    "currentStreak": "Current streak",
+    "longestStreak": "Longest streak",
+    "identityTallyTitle": "Identity in action",
+    "identityTally_one": "You've acted like this person {{count}} time.",
+    "identityTally_other": "You've acted like this person {{count}} times.",
+    "identityTallyGeneric_one": "You've shown up {{count}} time.",
+    "identityTallyGeneric_other": "You've shown up {{count}} times.",
+    "compoundingTitle": "The 1% effect",
+    "compoundingBody": "Getting 1% better each day barely shows at first — then it compounds. The same math works against you when you stand still.",
+    "growthLine": "1% better daily",
+    "baselineLine": "1% worse daily",
+    "compoundingCaption": "Over a year, tiny daily gains can multiply roughly {{factor}}×.",
+    "emptyTitle": "Nothing to chart yet",
+    "emptyBody": "Check off a habit or two and your progress will appear here.",
+    "perHabitTitle": "By habit"
+  },
+  "reflection": {
+    "title": "Weekly reflection",
+    "intro": "A few honest minutes each week keeps the system pointed in the right direction.",
+    "weekOf": "Week of {{date}}",
+    "prompts": {
+      "wins": "What went well, and which habit felt easiest?",
+      "friction": "Where did you get stuck, and what got in the way?",
+      "next": "What is one small adjustment for next week?"
+    },
+    "placeholder": "Write a sentence or two…",
+    "save": "Save reflection",
+    "saved": "Reflection saved",
+    "historyTitle": "Past reflections",
+    "emptyHistory": "Your reflections will collect here."
+  },
+  "inspiration": {
+    "title": "Inspiration",
+    "intro": "Short, original reads on the ideas behind Cairn.",
+    "readMore": "Read",
+    "principleTag": "Principle",
+    "storyTag": "Story"
+  },
+  "settings": {
+    "title": "Settings",
+    "languageSection": "Language",
+    "languageEn": "English",
+    "languageHe": "עברית",
+    "followSystem": "Match my device",
+    "appearanceSection": "Appearance",
+    "themeSystem": "System",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "motionSection": "Motion",
+    "reduceMotion": "Reduce motion",
+    "reduceMotionHelp": "Calmer transitions, no bouncing animations.",
+    "remindersSection": "Reminders",
+    "reminders": "Habit reminders",
+    "remindersHelp": "Optional nudges tied to your cues. You can turn these off anytime.",
+    "dataSection": "Your data",
+    "loadSample": "Load sample data",
+    "loadSampleHelp": "Adds a few example habits so you can explore the app.",
+    "resetAll": "Erase everything",
+    "resetConfirmTitle": "Erase all data?",
+    "resetConfirmBody": "This permanently deletes your habits, history and reflections from this device.",
+    "privacySection": "Privacy",
+    "privacyBody": "Cairn keeps everything on your device. No account, no tracking, no servers.",
+    "aboutSection": "About",
+    "attributionTitle": "With gratitude",
+    "attributionBody": "Cairn is an original app inspired by the modern behaviour-change movement that James Clear helped bring to the world. The ideas here are taught in our own words — for the source, read his book.",
+    "attributionCta": "Read James Clear's book",
+    "version": "Version {{version}}"
+  },
+  "errors": {
+    "title": "Something went sideways",
+    "body": "An unexpected error stopped this screen. Your data is safe on your device.",
+    "retry": "Try again"
+  }
+}

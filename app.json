@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Cairn",
+    "slug": "cairn",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "cairn",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#10151B"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.cairn.app"
+    },
+    "android": {
+      "package": "com.cairn.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#10151B"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-localization"
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "common": {
+    "appName": "Cairn",
+    "tagline": "אבנים קטנות. שביל ברור.",
+    "save": "שמירה",
+    "cancel": "ביטול",
+    "done": "סיום",
+    "edit": "עריכה",
+    "delete": "מחיקה",
+    "next": "הבא",
+    "back": "חזרה",
+    "skip": "דילוג",
+    "add": "הוספה",
+    "continue": "המשך",
+    "close": "סגירה",
+    "optional": "רשות",
+    "example": "דוגמה",
+    "getStarted": "בואו נתחיל",
+    "progressStep": "שלב {{current}} מתוך {{total}}"
+  },
+  "tabs": {
+    "today": "היום",
+    "progress": "התקדמות",
+    "inspiration": "השראה",
+    "settings": "הגדרות"
+  },
+  "onboarding": {
+    "welcomeTitle": "ברוכים הבאים ל-Cairn",
+    "welcomeBody": "שינוי גדול הוא בסך הכול ערימה של בחירות קטנות שחוזרות על עצמן. Cairn עוזר לכם לערום פעולות זעירות עד שהן הופכות למי שאתם.",
+    "welcomeCta": "מתחילים",
+    "identityTitle": "מי אתם הופכים להיות?",
+    "identityBody": "הרגלים שמחזיקים מעמד צומחים מתוך זהות, לא מתוך לחץ. השלימו את המשפט — כל הרגל שתשמרו הוא קול קטן עבור האדם הזה.",
+    "identityPrefix": "אני מישהו ש…",
+    "identityPlaceholder": "זז קצת בכל יום",
+    "identityExamplesTitle": "צריכים רעיון?",
+    "identityExamples": [
+      "שומר על הגוף והנפש שלו",
+      "מסיים את מה שהתחיל",
+      "נוכח עבור האנשים שהוא אוהב",
+      "מקיים הבטחות לעצמו"
+    ],
+    "habitsTitle": "בחרו הרגל אחד עד שלושה להתחלה",
+    "habitsBody": "פחות זה יותר. בחרו הרגלים קטנים מספיק שאי אפשר לסרב להם.",
+    "habitTitlePlaceholder": "למשל: להזיז את הגוף",
+    "cueLabel": "מתי זה יקרה?",
+    "cuePlaceholder": "למשל: אחרי קפה הבוקר",
+    "twoMinTitle": "כווצו לשתי דקות",
+    "twoMinBody": "לכל הרגל יש גרסת התחלה כל כך קטנה שהיא מרגישה כמעט קלה מדי. קודם תשלטו בעצם ההופעה; את הגודל מגדילים בהמשך.",
+    "twoMinPlaceholder": "למשל: לנעול נעליים ולצאת החוצה",
+    "addAnother": "הוספת הרגל נוסף",
+    "finishTitle": "הקֵרְן הראשון שלכם מוכן",
+    "finishBody": "בכל פעם שתופיעו, תוסיפו אבן. בואו נניח את הראשונה כבר היום.",
+    "finishCta": "מעבר ל\"היום\"",
+    "needTitle": "הוסיפו כותרת קצרה כדי שתוכלו לעקוב."
+  },
+  "today": {
+    "greeting": "היום",
+    "dateFormat": "dddd, D בMMMM",
+    "remaining_one": "נשאר הרגל אחד",
+    "remaining_other": "נשארו {{count}} הרגלים",
+    "allDoneTitle": "כל האבנים הונחו",
+    "allDoneBody": "הופעתם לכל ההרגלים של היום. עוד קול עבור מי שאתם הופכים להיות.",
+    "emptyTitle": "עדיין אין הרגלים",
+    "emptyBody": "הוסיפו את ההרגל הזעיר הראשון והתחילו את השרשרת כבר היום.",
+    "emptyCta": "יצירת הרגל",
+    "addHabit": "הרגל חדש"
+  },
+  "streak": {
+    "current": "רצף נוכחי",
+    "longest": "הארוך ביותר",
+    "count_one": "יום אחד",
+    "count_other": "{{count}} ימים",
+    "none": "טרם התחלתם",
+    "doneToday": "בוצע היום",
+    "restDay": "יום מנוחה",
+    "atRisk": "בסיכון",
+    "broken": "השרשרת אופסה",
+    "recoverTitle": "לא לפספס פעמיים",
+    "recoverBody": "פספסתם אתמול — זה אנושי. הכלל שחשוב באמת: לעולם לא לפספס יומיים ברצף. עשו עכשיו את גרסת שתי הדקות והשרשרת תמשיך לחיות.",
+    "recoverCta": "אני אופיע היום",
+    "votes_one": "ניתן קול אחד",
+    "votes_other": "ניתנו {{count}} קולות"
+  },
+  "habit": {
+    "newTitle": "הרגל חדש",
+    "editTitle": "עריכת הרגל",
+    "detailTitle": "הרגל",
+    "typeLabel": "איזה סוג של הרגל?",
+    "typeBuild": "לבנות הרגל",
+    "typeBreak": "לשבור הרגל",
+    "titleLabel": "תנו לו שם",
+    "titlePlaceholder": "למשל: לקרוא לפני השינה",
+    "identityLabel": "זהו קול עבור…",
+    "identityNone": "עדיין אין זהות",
+    "identityPick": "בחרו זהות",
+    "intentionLabel": "הפכו אותו לברור",
+    "intentionHelp": "החליטו מראש מתי ואיפה. תוכנית ברורה מנצחת כוח רצון.",
+    "intentionSentence": "אני {{habit}} ב{{time}}, ב{{location}}.",
+    "timeLabel": "מתי",
+    "timePlaceholder": "למשל: 7:00",
+    "locationLabel": "איפה",
+    "locationPlaceholder": "למשל: במטבח",
+    "stackLabel": "חברו אותו לשגרה",
+    "stackHelp": "הצמידו את ההרגל החדש למשהו שאתם כבר עושים בכל יום.",
+    "stackNone": "ללא חיבור",
+    "stackSentence": "אחרי ש{{anchor}}, אני {{habit}}.",
+    "twoMinLabel": "גרסת שתי הדקות",
+    "twoMinHelp": "החזרה הקטנה ביותר האפשרית. זה ההרגל שאליו אתם באמת מתחייבים.",
+    "twoMinPlaceholder": "למשל: לקרוא עמוד אחד",
+    "scheduleLabel": "באיזו תדירות?",
+    "scheduleDaily": "כל יום",
+    "scheduleWeekdays": "ימים מסוימים",
+    "saveCta": "שמירת הרגל",
+    "archive": "העברה לארכיון",
+    "deleteConfirmTitle": "למחוק את ההרגל?",
+    "deleteConfirmBody": "הפעולה מסירה את ההרגל ואת ההיסטוריה שלו. אי אפשר לבטל.",
+    "weekdayShort": ["א׳", "ב׳", "ג׳", "ד׳", "ה׳", "ו׳", "ש׳"]
+  },
+  "laws": {
+    "buildSection": "שיישאר",
+    "breakSection": "שיתפוגג",
+    "buildIntro": "ארבעה מנופים קטנים הופכים הרגל טוב לקל יותר לשמירה.",
+    "breakIntro": "כדי לרופף הרגל לא רצוי, הפכו כל מנוף לכיוון ההפוך.",
+    "build": {
+      "obvious": {
+        "title": "1 · הפכו אותו לברור",
+        "prompt": "נסחו את הרמז שיפעיל אותו",
+        "placeholder": "למשל: כשהקומקום מתחיל לרתוח"
+      },
+      "attractive": {
+        "title": "2 · הפכו אותו למושך",
+        "prompt": "שלבו אותו עם משהו שאתם נהנים ממנו",
+        "placeholder": "למשל: רק לשמוע את הפלייליסט האהוב בזמן הזה"
+      },
+      "easy": {
+        "title": "3 · הפכו אותו לקל",
+        "prompt": "הסירו מראש קצת חיכוך",
+        "placeholder": "למשל: להכין את כל מה שצריך מהערב"
+      },
+      "satisfying": {
+        "title": "4 · הפכו אותו למספק",
+        "prompt": "תנו לעצמכם תגמול מיידי וכן",
+        "placeholder": "למשל: לסמן את השרשרת וליהנות מהניצחון"
+      }
+    },
+    "break": {
+      "invisible": {
+        "title": "1 · הפכו אותו לבלתי נראה",
+        "prompt": "הסירו את הרמז מהסביבה שלכם",
+        "placeholder": "למשל: להשאיר את הטלפון בחדר אחר"
+      },
+      "unattractive": {
+        "title": "2 · הפכו אותו לבלתי מושך",
+        "prompt": "מסגרו מחדש מה הוא באמת עולה לכם",
+        "placeholder": "למשל: לשים לב כמה חוסר מנוחה הוא משאיר"
+      },
+      "difficult": {
+        "title": "3 · הפכו אותו לקשה",
+        "prompt": "הוסיפו חיכוך בינכם לבינו",
+        "placeholder": "למשל: להתנתק כך שיידרש מאמץ להתחיל"
+      },
+      "unsatisfying": {
+        "title": "4 · הפכו אותו לבלתי מספק",
+        "prompt": "הוסיפו מחיר מיידי או עד ראייה",
+        "placeholder": "למשל: לספר לחבר ולדווח כל יום"
+      }
+    }
+  },
+  "progress": {
+    "title": "ההתקדמות שלכם",
+    "completionRate": "שיעור הופעה",
+    "last30": "30 הימים האחרונים",
+    "currentStreak": "רצף נוכחי",
+    "longestStreak": "הרצף הארוך ביותר",
+    "identityTallyTitle": "זהות בפעולה",
+    "identityTally_one": "פעלתם כמו האדם הזה פעם אחת.",
+    "identityTally_other": "פעלתם כמו האדם הזה {{count}} פעמים.",
+    "identityTallyGeneric_one": "הופעתם פעם אחת.",
+    "identityTallyGeneric_other": "הופעתם {{count}} פעמים.",
+    "compoundingTitle": "אפקט האחוז",
+    "compoundingBody": "להשתפר ב-1% בכל יום כמעט לא נראה בהתחלה — ואז זה מצטבר. אותו חשבון פועל נגדכם כשאתם עומדים במקום.",
+    "growthLine": "1% טוב יותר ביום",
+    "baselineLine": "1% פחות טוב ביום",
+    "compoundingCaption": "לאורך שנה, רווחים יומיים זעירים יכולים להכפיל את עצמם בערך פי {{factor}}.",
+    "emptyTitle": "עדיין אין מה להציג",
+    "emptyBody": "סמנו הרגל או שניים וההתקדמות תופיע כאן.",
+    "perHabitTitle": "לפי הרגל"
+  },
+  "reflection": {
+    "title": "רפלקציה שבועית",
+    "intro": "כמה דקות כנות בכל שבוע שומרות על המערכת מכוונת לכיוון הנכון.",
+    "weekOf": "השבוע של {{date}}",
+    "prompts": {
+      "wins": "מה הלך טוב, ואיזה הרגל הרגיש הכי קל?",
+      "friction": "איפה נתקעתם, ומה עמד בדרך?",
+      "next": "מהו שינוי קטן אחד לשבוע הבא?"
+    },
+    "placeholder": "כתבו משפט או שניים…",
+    "save": "שמירת רפלקציה",
+    "saved": "הרפלקציה נשמרה",
+    "historyTitle": "רפלקציות קודמות",
+    "emptyHistory": "הרפלקציות שלכם ייאספו כאן."
+  },
+  "inspiration": {
+    "title": "השראה",
+    "intro": "קריאות קצרות ומקוריות על הרעיונות שמאחורי Cairn.",
+    "readMore": "לקריאה",
+    "principleTag": "עיקרון",
+    "storyTag": "סיפור"
+  },
+  "settings": {
+    "title": "הגדרות",
+    "languageSection": "שפה",
+    "languageEn": "English",
+    "languageHe": "עברית",
+    "followSystem": "לפי המכשיר שלי",
+    "appearanceSection": "מראה",
+    "themeSystem": "לפי המערכת",
+    "themeLight": "בהיר",
+    "themeDark": "כהה",
+    "motionSection": "תנועה",
+    "reduceMotion": "הפחתת תנועה",
+    "reduceMotionHelp": "מעברים רגועים יותר, בלי אנימציות קופצות.",
+    "remindersSection": "תזכורות",
+    "reminders": "תזכורות הרגלים",
+    "remindersHelp": "נדנודים לפי בחירה המקושרים לרמזים שלכם. אפשר לכבות בכל רגע.",
+    "dataSection": "הנתונים שלכם",
+    "loadSample": "טעינת נתוני דוגמה",
+    "loadSampleHelp": "מוסיף כמה הרגלים לדוגמה כדי שתוכלו להתנסות.",
+    "resetAll": "מחיקת הכול",
+    "resetConfirmTitle": "למחוק את כל הנתונים?",
+    "resetConfirmBody": "פעולה זו מוחקת לצמיתות את ההרגלים, ההיסטוריה והרפלקציות מהמכשיר הזה.",
+    "privacySection": "פרטיות",
+    "privacyBody": "Cairn שומר הכול על המכשיר שלכם. בלי חשבון, בלי מעקב, בלי שרתים.",
+    "aboutSection": "אודות",
+    "attributionTitle": "בהוקרה",
+    "attributionBody": "Cairn היא אפליקציה מקורית בהשראת תנועת שינוי ההתנהגות שג׳יימס קליר עזר להביא לעולם. הרעיונות כאן נלמדים במילים שלנו — למקור, קראו את ספרו.",
+    "attributionCta": "לספר של ג׳יימס קליר",
+    "version": "גרסה {{version}}"
+  },
+  "errors": {
+    "title": "משהו השתבש",
+    "body": "שגיאה לא צפויה עצרה את המסך הזה. הנתונים שלכם בטוחים על המכשיר.",
+    "retry": "לנסות שוב"
+  }
+}
